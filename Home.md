@@ -1,4 +1,4 @@
-dodatna uputstva za pregledanje
+dodatna uputstva za pregledanje, regex
 
 Dobrodošli u LibraryApp.
 
