@@ -1,5 +1,7 @@
 Dobrodošli u LibraryApp.
 
+///// VAŽNO: Ukoliko prilikom startovanja web api-ja ili web app-a dolazi do greške "unable to start iss server", potrebno je izbrisati hidden folder pod imenom .vs koji se nalazi u folderu solution-a, a vs će kreirati novi opet prilikom pokretanja app-a. Ovo pišem iz razloga što mi na računaru radi sve, a kada sam testa radi skinuo repo sa git-a i probao da pokrenem dobijam ovaj problem dok debug prolazi bez problema, te naglašavam jer smatram da je u kodu sve u redu i ne nalazim zašto bi se ovo dešavalo.
+
 Ova aplikacija se koristi za kompletnu administraciju biblioteke, te pregledanje knjiga od strane korisnika. Administrator ima mogućnost CRUD operacija nad svim entitetima biblioteke (osim žanrova, jer se u bazi nalazi set početno definisanih žanrova, koje nema potrebe menjati, a nove je redundantno dodavati, no svakako njihov prikaz je administratoru omogućen).
 Aplikacija je razdvojena u posebne sloveje, od kojih je Domain najbitniji. Zatim u arhitekturi dolazi Application sloj. Sledeći us EfDataAccess i EfCommands i sloj Applications(WebApp i Api)
 Korisnik može pregledati sve postojeće knjige i putem kataloga izlistati samo knjige određenog žanra (books/catalog). 
